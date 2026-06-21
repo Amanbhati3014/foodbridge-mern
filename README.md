@@ -129,20 +129,6 @@ Start frontend:
 npm run dev
 ```
 
-Frontend:
-
-```plaintext
-http://localhost:5173
-```
-
-Backend:
-
-```plaintext
-http://localhost:5000
-```
-
----
-
 # 🔐 Environment Variables
 
 Create `.env` inside backend:
